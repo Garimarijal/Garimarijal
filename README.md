@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi, I'm Garima! 👋
 
-<!--
-**Garimarijal/Garimarijal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics Engineering Student
 
-Here are some ideas to get you started:
+💻 Exploring Python, Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills & Tools
+- Python
+- C Programming
+- MATLAB
+- Git & GitHub
+
+### 📚 Currently Learning
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Data Analysis
+
+### 🌱 My Interests
+- Building practical projects
+- Exploring new technologies
+- Learning through experimentation
